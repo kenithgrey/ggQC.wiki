@@ -3,8 +3,7 @@ Vignette
 
 Things to do pre release
 * Make sure the c, u, np, p can handle missing data.
-* check constants for D5 and D6 
-
+* check constants for D5 and D6 (this was fixed with d2,d3,d4) but not fixed in the derivation function. 
 
 Things to Do After the First Release
 * medianX mR (or something rational of the sort)
