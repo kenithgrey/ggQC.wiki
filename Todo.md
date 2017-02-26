@@ -8,7 +8,7 @@ Things to do pre release
 * setting LCL.lower_phyiscal_limit as number (start with this one)
 * center_line_color
 * limits_color
-
+* warning or error if n = 1 for XbarR or XbarS chart style. 
 
 Things to Do After the First Release
 * medianX mR (or something rational of the sort)
