@@ -9,6 +9,7 @@ Things to do pre release
 * center_line_color
 * limits_color
 * warning or error if n = 1 for XbarR or XbarS chart style. 
+* stat_QC options for 1 and 2 sigma display. 
 
 Things to Do After the First Release
 * medianX mR (or something rational of the sort)
