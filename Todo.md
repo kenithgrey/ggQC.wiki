@@ -3,6 +3,7 @@ Vignette
 * Handling of "New Data"
 
 Things to do pre release
+* documentation for QC_lines() references require(rQC) may need to update this if the package name changes. 
 * Make sure the c, u, np, p can handle missing data.
 * setting LCL.lower_phyiscal_limit as number (start with this one)
 * warning or error if n = 1 for XbarR or XbarS chart style. 
