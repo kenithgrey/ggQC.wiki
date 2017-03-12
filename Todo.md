@@ -3,6 +3,7 @@ Vignette
 * Handling of "New Data"
 
 Things to do pre release
+* np chart needs n in stat_qc description
 * documentation for QC_lines() references require(rQC) may need to update this if the package name changes. 
 * Make sure the c, u, np, p can handle missing data.
 * setting LCL.lower_phyiscal_limit as number (start with this one)
