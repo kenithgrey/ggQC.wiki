@@ -1,6 +1,7 @@
 Vignette
 * Make sure you show how to change the line colors for UCL, CL, LCL
 * Handling of "New Data"
+* note how important setting the right group is.
 
 Things to do pre release
 * np chart needs n in stat_qc description
