@@ -4,8 +4,8 @@ Vignette
 * note how important setting the right group is.
 
 Things to do pre release
+* polish spelling, license info 
 * np chart needs n in stat_qc description
-* documentation for QC_lines() references require(rQC) may need to update this if the package name changes. 
 * Make sure the c, u, np, p can handle missing data.
 * warning or error if n = 1 for XbarR or XbarS chart style. 
 * understand what is happening between factors and numeric for different chart types (make uniform)
