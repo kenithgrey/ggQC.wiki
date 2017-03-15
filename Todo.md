@@ -5,7 +5,7 @@ Vignette
 
 Things to do pre release
 * polish spelling, license info 
-* np chart needs n in stat_qc description
+* np chart needs n in stat_qc description, need to see of np chart needs n in qc_lines()
 * Make sure the c, u, np, p can handle missing data.
 * warning or error if n = 1 for XbarR or XbarS chart style. 
 * understand what is happening between factors and numeric for different chart types (make uniform)
