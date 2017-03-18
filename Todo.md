@@ -4,7 +4,6 @@ Vignette
 * note how important setting the right group is.
 
 Things to do pre release
-* polish spelling @ 02 Level
 * np chart needs n in stat_qc description, need to see of np chart needs n in qc_lines()
 * Make sure the c, u, np, p can handle missing data.
 * warning or error if n = 1 for XbarR or XbarS chart style. 
