@@ -5,7 +5,6 @@ Vignette
 
 Things to do pre release
 * Make sure the c, u, np, p can handle missing data.
-* warning or error if n = 1 for XbarR or XbarS chart style. 
 * understand what is happening between factors and numeric for different chart types (make uniform)
   * Talk about ggplot( , aes(x,y, **group**)) 
 
