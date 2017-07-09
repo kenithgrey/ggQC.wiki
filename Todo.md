@@ -1,10 +1,19 @@
 Vignette
 * Handling of "New Data"
 
-Things to do pre release
+**Post 0.0.1 Release**
+* Fixed the bug with tukey distribution over 100 for median plots
 
-Things to Do After the First Release
-* Fix Known Issues
+**New Feature**
+Pareto charts in ggplot
+
+***
+
+**Goal**
+* simplify the use of stat_QC
+  1. Use layering to make this happen in the 
+
+**Bells and Whistels for stat_QC function** 
 * setting LCL.lower_phyiscal_limit as number (start with this one)
 * setting UCL.upper_phyiscal_limit as number
 * stat_QC options for 1 and 2 sigma display. 
