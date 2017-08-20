@@ -9,15 +9,15 @@ Pareto charts in ggplot
 
 ***
 
-**Goal**
+**Goals**
 * simplify the use of stat_QC
   1. Use layering to make this happen in the 
 
-**Bells and Whistels for stat_QC function** 
-* setting LCL.lower_phyiscal_limit as number (start with this one)
-* setting UCL.upper_phyiscal_limit as number
-* stat_QC options for 1 and 2 sigma display. 
-* medianX mR (or something rational of the sort)
-* violations
-* labels for UCL, CL, LCL
+* Bells and Whistels for stat_QC function** 
+  * setting LCL.lower_phyiscal_limit as number (start with this one)
+  * setting UCL.upper_phyiscal_limit as number
+  * stat_QC options for 1 and 2 sigma display. 
+  * medianX mR (or something rational of the sort)
+  * violations - points red when the fall outside the control limit. perhaps an optional color gradient when as points approach the three sigma limits. 
+  * labels for UCL, CL, LCL
 
