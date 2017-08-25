@@ -13,6 +13,7 @@ Pareto charts in ggplot
 * simplify the use of stat_QC
   1. Use layering to make this happen in the
   2. Improve handling of dates. Right now a mR plot remove the first point in the list of dates rather than the first chronological date.  
+   * the axis is rendered before processing so this will need to be done by the user at this time. Need to make notes in documentation. 
  
 
 * Bells and Whistels for stat_QC function** 
