@@ -1,1 +1,1 @@
-Welcome to the rQC wiki!
+Welcome to the ggQC wiki!
