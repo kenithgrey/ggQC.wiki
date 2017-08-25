@@ -11,7 +11,9 @@ Pareto charts in ggplot
 
 **Goals**
 * simplify the use of stat_QC
-  1. Use layering to make this happen in the 
+  1. Use layering to make this happen in the
+  2. Improve handling of dates. Right now a mR plot remove the first point in the list of dates rather than the first chronological date.  
+ 
 
 * Bells and Whistels for stat_QC function** 
   * setting LCL.lower_phyiscal_limit as number (start with this one)
