@@ -8,6 +8,9 @@ Vignette
 Pareto charts in ggplot
 
 ***
+**Errors to Resolve**
+  when plotting more complex plots: 
+    The plyr::rename operation has created duplicates for the following name(s): (`digits`) 
 
 **Goals**
 * simplify the use of stat_QC
