@@ -24,3 +24,5 @@ Pareto charts in ggplot
   * violations - points red when the fall outside the control limit. perhaps an optional color gradient when as points approach the three sigma limits. 
   * labels for UCL, CL, LCL
 
+Documentation
+* Add documentation about how to use the group="" to change the way XbarR functions are observed
