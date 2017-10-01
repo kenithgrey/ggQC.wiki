@@ -1,12 +1,14 @@
-Summary
-![release plan 0.0.2](http://ggqc.r-bar.net/GIThub/release%200.0.2.PNG =200x)
-Vignette
+# Summary
+
+<img src="http://ggqc.r-bar.net/GIThub/release%200.0.2.PNG" width="300">
+
+# Vignette
 * Handling of "New Data"
 
-**Post 0.0.1 Release**
+## Post 0.0.1 Release 
 * Fixed the bug with tukey distribution over 100 for median plots
 
-**New Feature**
+# New Features
 Pareto charts in ggplot - code for feature complete
 
 
