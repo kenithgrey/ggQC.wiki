@@ -5,7 +5,8 @@ Vignette
 * Fixed the bug with tukey distribution over 100 for median plots
 
 **New Feature**
-Pareto charts in ggplot
+Pareto charts in ggplot - code for feature complete
+
 
 ***
 **Errors to Resolve**
