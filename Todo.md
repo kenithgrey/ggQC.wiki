@@ -1,3 +1,5 @@
+Summary
+![release plan 0.0.2](http://ggqc.r-bar.net/GIThub/release%200.0.2.PNG =200x)
 Vignette
 * Handling of "New Data"
 
@@ -29,3 +31,5 @@ Documentation
 * Add documentation about how to use the group="" to change the way XbarR functions are observed
 * check for bug with stat_QC grouping and calculating statistics
 * allow an XmR processing under special condition for QC_lines()
+
+
