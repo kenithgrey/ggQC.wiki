@@ -13,6 +13,8 @@ Pareto charts in ggplot - code for feature complete
 
 
 ***
+Feature: Use QC error bars on XBAR points. 
+
 **Errors to Resolve**
 **Goals**
 * simplify the use of stat_QC
