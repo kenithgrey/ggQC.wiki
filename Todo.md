@@ -10,6 +10,7 @@
   * medianX mR (or something rational of the sort)
   * violations - Make it so a you can get a specific graph for the violations
 * EWMA, Hotelling T2, EMP3-MSA
+* Capability analysis. 
 * Is it possible to generalize the control charts to other distribution families?
  
 
