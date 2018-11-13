@@ -3,7 +3,7 @@
 # Desirable New Features
 * Use QC error bars on XBAR points. Need to think about this as there may be only some times when it is appropriate
 * Bells and Whistels for stat_QC function** 
-  * **<done>** setting LCL.lower_phyiscal_limit as number (start with this one)
+  * setting LCL.lower_phyiscal_limit as number (start with this one) **<done>** 
   * **<done>** setting UCL.upper_phyiscal_limit as number
   * **<done>** labels for UCL, CL, LCL
   * stat_QC options for 1 and 2 sigma display. 
