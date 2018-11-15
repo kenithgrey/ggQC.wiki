@@ -6,7 +6,7 @@
   * **done** setting LCL.lower_phyiscal_limit as number (start with this one) **done** 
   * **done** setting UCL.upper_phyiscal_limit as number
   * **done** labels for UCL, CL, LCL
-  * stat_QC options for 1 and 2 sigma display. 
+  * **done** stat_QC options for 1 and 2 sigma display. 
   * medianX mR (or something rational of the sort)
   * **done** violations - Make it so a you can get a specific graph for the violations
 * EWMA, Hotelling T2, EMP3-MSA
